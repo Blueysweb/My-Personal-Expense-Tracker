@@ -1,5 +1,3 @@
----
-
 ## Files explained
 
 ### `expense.py`
@@ -74,8 +72,6 @@ Automatically created when you add your first expense. Stores all
 expense data in JSON format so it persists between sessions. You
 do not need to create or edit this file manually.
 
----
-
 ## Design decisions
 
 **Why JSON for storage?**
@@ -106,8 +102,6 @@ When an expense is deleted, the remaining expenses are renumbered
 so IDs are always consecutive starting from 1. This makes the
 delete feature more user-friendly since the user always sees a
 clean numbered list with no gaps.
-
----
 
 ## What I learned building this
 
